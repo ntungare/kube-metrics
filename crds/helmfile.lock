@@ -1,0 +1,7 @@
+version: v1.2.3
+dependencies:
+  - name: prometheus-operator-crds
+    repository: https://prometheus-community.github.io/helm-charts
+    version: 25.0.1
+digest: sha256:129235ffb1c71f4a3e772d541b49428d2acbe7b27fc22f99f2dfebd1365420da
+generated: "2025-12-26T17:24:11.47138+05:30"

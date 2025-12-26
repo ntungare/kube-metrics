@@ -1,0 +1,22 @@
+defaultRules:
+  create: false
+
+crds:
+  upgradeJob:
+    enabled: true
+
+grafana:
+  enabled: true
+  admin:
+    existingSecret: grafana-admin
+  service:
+    type: NodePort
+    nodePort: 30000
+
+prometheus:
+  prometheusSpec:
+    podMonitorSelectorNilUsesHelmValues: false
+    serviceMonitorSelectorNilUsesHelmValues: false
+  service:
+    type: NodePort
+    nodePort: 30001
