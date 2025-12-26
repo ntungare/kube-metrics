@@ -46,6 +46,15 @@ Contains configuration to deploy the full Kube Prometheus Stack.
 *   **Namespace**: `monitoring` (created if not exists)
 *   **Values**: Configured via `stack/values/kube-prometheus-stack.yaml`
 
+**Important**: Grafana requires an admin secret to be present in the namespace before installation.
+
+```bash
+kubectl create secret generic grafana-admin \
+  -n monitoring \
+  --from-literal=admin-user=dummy-user \
+  --from-literal=admin-password=dummy-password
+```
+
 To apply:
 ```bash
 helmfile -f stack/helmfile.yaml apply
